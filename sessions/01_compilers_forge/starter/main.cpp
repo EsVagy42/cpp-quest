@@ -1,3 +1,5 @@
+#include "display.h"
+
 #include <iomanip>
 #include <iostream>
 #include <limits>  // For Side Quest 4
@@ -42,8 +44,7 @@ int main() {
     // std::cout << "int max: " << std::numeric_limits<int>::max() << "\n";
     // Do this for: char, short, int, long, float, double, bool
 
-    std::cout << "Character display not yet implemented!\n";
-    std::cout << "Open starter/main.cpp and complete the quest.\n";
+    displayCharacter("Aldric the Brave", "Warrior", 5, 120, 150);
 
     return 0;
 }
